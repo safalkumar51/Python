@@ -1,0 +1,8 @@
+services:
+  bank-app:
+    build: .
+    container_name: banwari-bank
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data.json:/app/data.json
