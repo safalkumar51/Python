@@ -31,6 +31,7 @@ dist/
 *.log
 *.tmp
 *.bak
+**/.ipynb_checkpoints/
 
 # IDE/editor files
 .vscode/
